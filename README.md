@@ -1,28 +1,24 @@
-# What's up?
+# Hello world!
 
-## About me
-Hello everyone! I'm Norbert, a software engineer passionate about building things, solving problems and continuously learning new technologies.  
+## About Me
+I'm a **Software Engineer focused on building modern, scalable & user-friendly applications**, with a strong foundation in frontend development and a growing interest in backend engineering.
 
-I started my journey in frontend development, where I discovered my passion for creating modern and user-friendly apps. Over time, my curiosity led me deeper into backend, databases and software architecture.  
+I leverage modern technologies and AI-assisted tools in my daily workflow to improve productivity, solve technical challenges and deliver high-quality solutions. I value clean code, maintainability, problem-solving, and continuous learning, always striving to build software that delivers real business value.
 
-Currently, I'm growing as a fullstack developer, expanding my skills across the stack and exploring new ways to build reliable, scalable and maintainable applications.
-
-## What I'm working with
+## Technologies & Tools
 
 ### Frontend
 - Next.js / React.js
-- React Hook Form /w Zod
-- React Testing Library
+- React Hook Form + Zod
 - Redux Toolkit / Zustand / Context API
 - Material UI / Hero UI / Tailwind CSS
 - Axios / TanStack Query
-- Typescript
-- Vitest
+- React Testing Library / Vitest
 
-###  Tools
-- Figma
-- Vite
-
-### What's next?
+### Workflow
 - Docker
-- Laravel (used at work)
+- CI/CD
+- ChatGPT / Gemini
+
+### Currently Exploring
+- Java / Spring Boot
